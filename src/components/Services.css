@@ -1,0 +1,321 @@
+/* ===== NAVBAR ===== */
+.services-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.services-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.services-logoicon {
+  font-size: 24px;
+  color: #E6C200;
+  transition: 0.3s;
+}
+
+.services-logoicon:hover {
+  color: #ffd700;
+  transform: scale(1.1);
+}
+
+.services-header nav a {
+  margin: 0 12px;
+  font-size: 14px;
+  color: white;
+  text-decoration: none;
+  position: relative;
+}
+
+.services-header nav a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -3px;
+  left: 0;
+  background: #052910;
+  transition: 0.3s;
+}
+
+.services-header nav a:hover::after {
+  width: 100%;
+}
+
+/* NAV BUTTONS */
+.services-nav-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.services-btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.services-btn.primary {
+  background: #E6C200;
+  color: black;
+}
+
+.services-btn.primary:hover {
+  background: #caa800;
+}
+
+.services-btn.outline {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+}
+
+.services-btn.outline:hover {
+  background: white;
+  color: black;
+}
+
+/* DROPDOWN */
+/* Dropdown container */
+.services-dropdown {
+  position: relative;
+  display: inline-block; 
+}
+
+/* Dropdown trigger (Login ▾) */
+.services-dropdown > button,
+.services-dropdown > .dropdown-trigger {
+  display: flex;          
+  align-items: center;     
+  gap: 4px;             
+  background: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* Dropdown menu styling */
+.services-dropdown-menu {
+  position: absolute;
+  top: 110%;
+  right: 0;
+  background: white;
+  color: black;
+  border-radius: 6px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  z-index: 999;
+  min-width: 140px;       
+  padding: 4px 0;         
+  display: block;         
+}
+
+/* Menu items */
+.services-dropdown-menu p {
+  margin: 0;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;           
+  align-items: center;
+  gap: 6px;                
+  padding: 8px 12px;      
+}
+
+/* Hover effect */
+.services-dropdown-menu p:hover {
+  background: #bcd6f0;
+  border-radius: 4px;
+}
+
+/* ===== SERVICES SECTION ===== */
+.services-section {
+  padding: 80px 20px;
+  background-color: #f5f5f5;
+  color: #111;
+  text-align: center;
+}
+
+.services-section h2 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.services-subtitle {
+  font-size: 1rem;
+  max-width: 700px;
+  margin: 0 auto 50px;
+  line-height: 1.4;
+  color: #555;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* CARD STYLING */
+.service-card {
+  background: #fff;
+  color: #111;
+  border-radius: 20px;
+  padding: 30px 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: all 0.4s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 30px rgba(0,0,0,0.15);
+  background-color: #c6c5bf;
+  color: #fff;
+}
+
+.service-card:hover h3,
+.service-card:hover p {
+  color: #fff;
+}
+
+/* ICON STYLING */
+.service-icon {
+  font-size: 3rem;
+  background: #504b18;
+  color: #fff;
+  padding: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+
+.service-card:hover .service-icon {
+  transform: scale(1.2);
+  background-color: #fff;
+  color: #6c6b33;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* TITLE & DESCRIPTION */
+.service-card h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  transition: color 0.3s ease;
+}
+
+.service-card p {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  margin-bottom: 15px;
+  transition: color 0.3s ease;
+}
+
+/* BUTTON */
+.btn-learn {
+  background: linear-gradient(135deg, #465fac, #5ae8e8); /* dark blue → purple */
+  color: #fff;
+  padding: 8px 45px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(109, 40, 217, 0.4);
+}
+
+/* Hover effect */
+.btn-learn:hover {
+  background: linear-gradient(135deg, #5eaae4, #2a6f7f); /* brighter blue → purple */
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(157, 214, 235, 0.7);
+}
+
+
+/* RESPONSIVE CARDS */
+@media (max-width: 1024px) {
+  .services-header {
+    flex-wrap: wrap;
+    gap: 14px;
+    padding: 12px 24px;
+  }
+
+  .services-header nav,
+  .services-nav-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .services-header nav a {
+    margin: 0;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .services-header {
+    padding: 12px 16px;
+    align-items: flex-start;
+  }
+
+  .services-logo,
+  .services-header nav,
+  .services-nav-buttons {
+    width: 100%;
+  }
+
+  .services-section {
+    padding: 56px 16px;
+  }
+
+  .services-section h2 {
+    font-size: clamp(2rem, 7vw, 2.4rem);
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .services-header {
+    padding: 10px 12px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-learn {
+    width: 100%;
+    padding-inline: 1rem;
+  }
+}

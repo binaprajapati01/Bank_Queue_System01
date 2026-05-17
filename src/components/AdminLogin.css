@@ -1,0 +1,156 @@
+/* ===== PAGE ===== */
+.adminLoginPage {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+}
+
+/* BACKGROUND BLUR (SAFE) */
+.adminLoginPage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: inherit; /* same image */
+  filter: blur(6px);   /* control blur here */
+  transform: scale(1.05); /* avoid edges cutting */
+  z-index: 0;
+}
+
+/* KEEP CONTENT ABOVE */
+.adminLoginContainer {
+  position: relative;
+  z-index: 2;
+}
+
+/* GLASS CARD */
+.adminLoginCard {
+  width: 360px;
+  padding: 40px 30px;
+  border-radius: 20px;
+
+  /* FIXED GLASS EFFECT */
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255,255,255,0.2);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+
+  text-align: center;
+  color: #fff;
+}
+
+/* HEADER */
+.adminLoginHeader h2 {
+  margin-top: 10px;
+  font-size: 26px;
+}
+
+.adminLoginHeader p {
+  font-size: 13px;
+  color: #ddd;
+}
+
+/* ICON */
+.adminLoginIcon {
+  font-size: 40px;
+  color: #FFD700;
+}
+
+/* FORM */
+.adminLoginForm {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.adminLoginForm input {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+}
+
+.adminLoginForm input::placeholder {
+  color: #eee;
+}
+
+/* BUTTON */
+.adminLoginBtn {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+
+  background: linear-gradient(135deg, #FFD700, #FFEA00);
+  color: black;
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.adminLoginBtn:hover {
+  transform: scale(1.05);
+}
+.adminRegisterLink {
+  margin-top: 15px;
+  font-size: 13px;
+  color: white;
+  text-align: center;
+}
+.adminRegisterLink span {
+  color: #E6C200;
+  cursor: pointer;
+  font-weight: 600;
+}
+.adminRegisterLink span:hover {
+  text-decoration: underline;
+}
+/* FOOTER */
+.adminLoginFooter {
+  margin-top: 15px;
+  font-size: 12px;
+}
+
+.adminLoginFooter a {
+  color: #FFD700;
+}
+
+@media (max-width: 768px) {
+  .adminLoginPage {
+    min-height: 100vh;
+    height: auto;
+    padding: 24px 16px;
+  }
+
+  .adminLoginContainer,
+  .adminLoginCard {
+    width: 100%;
+  }
+
+  .adminLoginCard {
+    max-width: 22.5rem;
+    padding: 2rem 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .adminLoginPage {
+    padding: 16px 12px;
+  }
+
+  .adminLoginHeader h2 {
+    font-size: 1.5rem;
+  }
+}

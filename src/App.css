@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+* {
+  transition: all 0.3s ease-in-out;
+}
+
+button {
+  cursor: pointer;
+}

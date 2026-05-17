@@ -1,0 +1,166 @@
+/* ===== PAGE ===== */
+.register-page {
+  position: relative;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* OVERLAY */
+.register-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(0, 0, 0, 0.75),
+    rgba(15, 23, 42, 0.85)
+  );
+}
+
+/* CONTAINER */
+.register-container {
+  position: relative;
+  z-index: 2;
+}
+
+/* GLASS CARD */
+.register-box {
+  width: 360px;
+  padding: 35px;
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+
+  box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+  color: white;
+  text-align: center;
+
+  animation: fadeUp 0.5s ease;
+}
+
+/* HEADER */
+.register-header h2 {
+  margin-top: 10px;
+}
+
+.register-header p {
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+/* ICON */
+.register-icon {
+  font-size: 32px;
+  color: #E6C200;
+}
+
+/* FORM */
+.register-form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+/* ERROR MESSAGE */
+.error {
+  color: #ff4d4f;
+  font-size: 13px;
+  text-align: left;
+  margin-top: -5px;
+}
+
+/* INPUT FOCUS EFFECT */
+.register-form input:focus {
+  outline: none;
+  border: 1px solid #E6C200;
+  box-shadow: 0 0 5px rgba(230, 194, 0, 0.5);
+}
+
+/* SUCCESS FEEL BUTTON */
+.register-btn:active {
+  transform: scale(0.97);
+}
+
+/* INPUTS */
+.register-form input {
+  padding: 11px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.15);
+  color: white;
+}
+
+.register-form input::placeholder {
+  color: #ddd;
+}
+
+/* BUTTON */
+.register-btn {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 8px;
+
+  background: linear-gradient(135deg, #E6C200, #ffd700);
+  color: black;
+  font-weight: 600;
+
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-btn:hover {
+  transform: scale(1.05);
+}
+
+/* LOGIN LINK */
+.login-link {
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+.login-link span {
+  color: #E6C200;
+  cursor: pointer;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .register-page {
+    min-height: 100vh;
+    height: auto;
+    padding: 24px 16px;
+  }
+
+  .register-container,
+  .register-box {
+    width: 100%;
+  }
+
+  .register-box {
+    max-width: 22.5rem;
+    padding: 28px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .register-page {
+    padding: 16px 12px;
+  }
+}

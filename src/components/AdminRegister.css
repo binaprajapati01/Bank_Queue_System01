@@ -1,0 +1,135 @@
+.adminRegPage {
+  position: relative;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.adminRegOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(0,0,0,0.75), rgba(15,23,42,0.85));
+}
+
+.adminRegContainer {
+  position: relative;
+  z-index: 2;
+}
+
+.adminRegBox {
+  width: 360px;
+  padding: 35px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+  color: white;
+  text-align: center;
+  animation: adminRegFadeUp 0.5s ease;
+}
+
+.adminRegHeader h2 {
+  margin-top: 10px;
+}
+
+.adminRegHeader p {
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+.adminRegIcon {
+  font-size: 32px;
+  color: #E6C200;
+}
+
+.adminRegForm {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.adminRegForm input {
+  padding: 11px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.15);
+  color: white;
+}
+
+.adminRegForm input::placeholder {
+  color: #ddd;
+}
+
+.adminRegForm input:focus {
+  outline: none;
+  border: 1px solid #E6C200;
+  box-shadow: 0 0 5px rgba(230,194,0,0.5);
+}
+
+.adminRegError {
+  color: #ff4d4f;
+  font-size: 13px;
+  text-align: left;
+  margin-top: -5px;
+}
+
+.adminRegBtn {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #E6C200, #ffd700);
+  color: black;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.adminRegBtn:hover {
+  transform: scale(1.05);
+}
+
+.adminRegBtn:active {
+  transform: scale(0.97);
+}
+
+.adminRegBtn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.adminRegLink {
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+.adminRegLink span {
+  color: #E6C200;
+  cursor: pointer;
+}
+
+@keyframes adminRegFadeUp {
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .adminRegPage {
+    min-height: 100vh;
+    height: auto;
+    padding: 24px 16px;
+  }
+  .adminRegContainer, .adminRegBox {
+    width: 100%;
+  }
+  .adminRegBox {
+    max-width: 22.5rem;
+    padding: 28px 20px;
+  }
+}

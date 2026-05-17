@@ -1,0 +1,186 @@
+/* ===== PAGE BACKGROUND ===== */
+.token-page {
+  min-height: 100vh;
+  width: 100%;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== OVERLAY ===== */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  z-index: 1;
+}
+
+/* ===== WRAPPER ===== */
+.token-wrapper {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* ===== FORM CONTAINER ===== */
+.token-container {
+  color: white;
+}
+
+/* ===== FORM CARD ===== */
+.token-form {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  padding: 25px;
+  border-radius: 16px;
+  width: 300px;
+
+  box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+.token-form h2{
+  align-items: center;
+}
+
+/* ===== FORM TITLE ===== */
+.form-title {
+  text-align: center;
+  margin-bottom: 15px;
+  color: white;
+}
+
+/* ===== FORM GROUP ===== */
+.form-group {
+  text-align: left;
+  margin-bottom: 12px;
+  width: 100%;
+}
+
+.form-group label {
+  font-size: 14px;
+}
+
+/* ===== INPUTS (FIXED ALIGNMENT) ===== */
+.token-form input,
+.token-form select {
+  width: 100%;              /* FIXED */
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  box-sizing: border-box;   /* IMPORTANT */
+}
+
+/* ===== TOKEN DISPLAY ===== */
+.token-display {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  padding: 25px;
+  border-radius: 16px;
+  text-align: center;
+  color: white;
+
+  width: 220px;
+
+  box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+.token-display h1 {
+  font-size: 40px;
+  margin: 10px 0;
+  color: #E6C200;
+}
+
+/* ===== BUTTON BASE ===== */
+.btn {
+  padding: 8px 18px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 10px;
+  width: 100%;
+}
+
+/* ===== GENERATE BUTTON ===== */
+.btn.primary {
+  background: #E6C200;
+  color: black;
+}
+
+.btn.primary:hover {
+  background: #caa800;
+}
+
+/* ===== DOWNLOAD BUTTON ===== */
+.btn.secondary {
+  background: #E6C200;
+  color: black;
+}
+
+.btn.secondary:hover {
+  background: #caa800;
+}
+
+/* ===== Cancel BUTTON ===== */
+.btn.second {
+  background: red;
+  color: white;
+}
+
+.btn.second:hover {
+  background: #dd6946;
+}
+
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .token-page {
+    padding: 24px 16px;
+  }
+
+  .token-wrapper {
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+  }
+
+  .token-form {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .token-display {
+    width: 100%;
+    max-width: 220px;
+  }
+}
+
+@media (max-width: 480px) {
+  .token-page {
+    padding: 16px 12px;
+  }
+
+  .token-form,
+  .token-display {
+    max-width: 100%;
+  }
+}
